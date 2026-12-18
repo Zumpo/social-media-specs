@@ -1,0 +1,60 @@
+{
+  "name": "@zumpo/social-media-specs",
+  "version": "1.0.0",
+  "description": "Up-to-date social media character limits, media specs, counting rules, and zero-dependency TypeScript post validator maintained by Zumpo.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Zumpo/social-media-specs.git"
+  },
+  "homepage": "https://zumpo.io/platforms",
+  "bugs": {
+    "url": "https://github.com/Zumpo/social-media-specs/issues"
+  },
+  "keywords": [
+    "social-media",
+    "character-limits",
+    "media-specs",
+    "instagram",
+    "twitter",
+    "x-api",
+    "linkedin",
+    "tiktok",
+    "youtube",
+    "threads",
+    "bluesky",
+    "mastodon",
+    "facebook",
+    "pinterest",
+    "reddit",
+    "snapchat",
+    "telegram",
+    "google-business-profile",
+    "validator",
+    "zumpo"
+  ],
+  "files": [
+    "dist",
+    "data/specs.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./specs.json": "./data/specs.json"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test test/validate.test.ts"
+  }
+}
